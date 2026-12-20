@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">भक्तिनाद</string>
+    <string name="nav_home">मुख्य</string>
+    <string name="nav_library">संग्रह</string>
+    <string name="nav_favorites">आवडते</string>
+    <string name="nav_settings">सेटिंग्ज</string>
+
+    <string name="greeting_morning">शुभ प्रभात • जय श्रीराम</string>
+    <string name="greeting_afternoon">शुभ दुपार • जय हनुमान</string>
+    <string name="greeting_evening">शुभ संध्या • जय बजरंगबली</string>
+    <string name="greeting_night">शुभ रात्री • श्रीराम जय राम</string>
+
+    <string name="section_daily">दैनिक पठण</string>
+    <string name="section_featured">विशेष संकलन</string>
+    <string name="section_continue">पुढे ऐका</string>
+    <string name="section_all_stotras">सर्व स्तोत्र व आरत्या</string>
+    <string name="section_quick_jaap">आजचा जप</string>
+
+    <string name="action_play_now">आता ऐका</string>
+    <string name="action_read_lyrics">लिरिक्स वाचा</string>
+    <string name="action_pause">थांबवा</string>
+    <string name="action_play">सुरू करा</string>
+    <string name="action_share">शेअर करा</string>
+    <string name="action_attach_audio">निज ऑडिओ</string>
+    <string name="action_clear_audio">मूळ पठणावर परत जा</string>
+
+    <string name="search_hint">चालीसा, सुंदरकांड किंवा आरती शोधा…</string>
+    <string name="empty_favorites_title">अद्याप कोणतेही आवडते स्तोत्र नाही</string>
+    <string name="empty_favorites_body">कोणत्याही चालीसा, स्तोत्र किंवा आरतीवरील हृदय चिन्हावर टॅप करून ती येथे जतन करा.</string>
+    <string name="empty_search_title">काहीही आढळले नाही</string>
+    <string name="empty_search_body">दुसरे नाव किंवा श्रेणी निवडून पुन्हा प्रयत्न करा.</string>
+
+    <string name="jaap_title">डिजिटल जप माळ</string>
+    <string name="jaap_subtitle">श्रीराम जय राम जय जय राम</string>
+    <string name="jaap_tap_hint">मणी मोजण्यासाठी वर्तुळावर टॅप करा</string>
+    <string name="jaap_reset">पुन्हा सुरू करा</string>
+
+    <string name="mode_real_audio">मूळ ऑडिओ</string>
+    <string name="mode_ambient">फक्त वाचन</string>
+
+    <string name="settings_appearance">देखावा व अक्षरे</string>
+    <string name="settings_audio">ऑडिओ व नाद</string>
+    <string name="settings_about">भक्तिनाद विषयी</string>
+    <string name="settings_theme">थीम निवडा</string>
+    <string name="settings_theme_system">सिस्टीम</string>
+    <string name="settings_theme_light">दिवस (उबदार)</string>
+    <string name="settings_theme_dark">संध्या (गडद)</string>
+    <string name="settings_font_size">लिरिक्स अक्षर आकार</string>
+    <string name="settings_show_meaning">मराठी अर्थ दाखवा</string>
+    <string name="settings_tanpura_volume">तंबोरा नाद पातळी</string>
+    <string name="settings_bell_sound">मंदिर घंटा नाद</string>
+    <string name="settings_speed">पठणाची गती</string>
+    <string name="settings_about_desc">भक्तिनाद हे दैनंदिन उपासनेसाठी बनवलेले शांत व शुद्ध मराठी भक्ती ऑडिओ व लिरिक्स अँप आहे. यात हनुमान चालीसा, सुंदरकांड, मारुती स्तोत्र, हनुमानाष्टक, बजरंग बाण आणि आरत्या ऑफलाइन उपलब्ध आहेत.</string>
+</resources>

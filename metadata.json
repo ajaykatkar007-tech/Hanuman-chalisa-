@@ -1,0 +1,6 @@
+{
+  "name": "भक्तिनाद",
+  "description": "हनुमान चालीसा, सुंदरकांड, मारुती स्तोत्र आणि आरती ऑडिओ व मराठी अर्थासह ऐका आणि वाचा.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
